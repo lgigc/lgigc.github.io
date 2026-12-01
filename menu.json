@@ -2,12 +2,12 @@
   "name": "IGC Media",
   "version": "1.0.0",
   "headline": "IGC Media",
-  "logo": "{PREFIX}{SERVER}/assets/logo.png",
-  "background": "{PREFIX}{SERVER}/assets/background.jpg",
+  "logo": "https://lgigc.github.io/assets/logo.png",
+  "background": "https://lgigc.github.io/assets/background.jpg",
   "cache": false,
-  "action": "link:{PREFIX}{SERVER}/app/",
+  "action": "link:https://lgigc.github.io/app/",
   "ready": {
-    "action": "link:{PREFIX}{SERVER}/app/"
+    "action": "link:https://lgigc.github.io/app/"
   },
   "menu": [
     {
@@ -17,9 +17,9 @@
       "focus": true,
       "execute": true,
       "data": {
-        "action": "link:{PREFIX}{SERVER}/app/",
+        "action": "link:https://lgigc.github.io/app/",
         "ready": {
-          "action": "link:{PREFIX}{SERVER}/app/"
+          "action": "link:https://lgigc.github.io/app/"
         },
         "pages": [
           {
@@ -32,9 +32,9 @@
                 "title": "IGC Media",
                 "headline": "Player Oficial",
                 "text": "Abrindo o player em tela cheia...",
-                "image": "{PREFIX}{SERVER}/assets/banner.png",
+                "image": "https://lgigc.github.io/assets/banner.png",
                 "imageFiller": "cover",
-                "action": "link:{PREFIX}{SERVER}/app/",
+                "action": "link:https://lgigc.github.io/app/",
                 "focus": true,
                 "execute": true
               },
@@ -46,7 +46,7 @@
                 "title": "Recarregar",
                 "headline": "Atualizar Player",
                 "text": "Reabrir o player web",
-                "action": "link:{PREFIX}{SERVER}/app/"
+                "action": "link:https://lgigc.github.io/app/"
               },
               {
                 "type": "default",
@@ -77,7 +77,7 @@
                 "color": "msx-black-soft",
                 "icon": "msx-red:play-arrow",
                 "title": "Abrindo IGC Media...",
-                "action": "link:{PREFIX}{SERVER}/app/",
+                "action": "link:https://lgigc.github.io/app/",
                 "execute": true
               }
             ]
